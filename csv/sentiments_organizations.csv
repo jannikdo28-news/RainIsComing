@@ -9,7 +9,7 @@ NWS,NWS,ORG,-0.04475308641975308,0.0,de,10.800000000000002
 GEO,GEO,ORG,1.1764705882352942,0.0,de,8.5
 Deutschem Wetterdienst,Deutschem Wetterdienst,ORG,-0.1219512195121951,0.2439024390243902,de,8.200000000000001
 lby,lby,ORG,-0.3809523809523809,0.0,de,6.300000000000001
-MV,MV,ORG,-0.2719298245614034,0.0,de,5.700000000000002
+MV,MV,ORG,-0.2719298245614034,0.0,de,5.700000000000001
 Der Deutsche Wetterdienst,Der Deutsche Wetterdienst,ORG,-0.45652173913043465,0.0,de,4.6000000000000005
 GeoSphere Austria,GeoSphere Austria,ORG,0.0,0.0,de,4.6
 I Paper,I Paper,ORG,0.0,0.0,de,4.6
@@ -17,11 +17,11 @@ Geosphere Austria,Geosphere Austria,ORG,0.1891891891891892,0.0,de,3.699999999999
 GDV,GDV,ORG,0.0,0.30303030303030304,de,3.3
 Deutschen Wetterdiensts,Deutschen Wetterdiensts,ORG,0.0,0.0,de,3.2
 DW…,DW…,ORG,0.0,0.0,de,2.8
-Paraguay,Paraguay,ORG,0.0,0.0,de,2.8
 …,…,ORG,0.0,0.0,de,2.8
+Paraguay,Paraguay,ORG,0.0,0.0,de,2.8
 US-Medien,US-Medien,ORG,-0.7777777777777776,0.0,de,2.7
-D…,D…,ORG,0.0,0.0,de,2.6
 lhe,lhe,ORG,-0.7115384615384616,0.0,de,2.6
+D…,D…,ORG,0.0,0.0,de,2.6
 mv,mv,ORG,0.2916666666666667,0.0,de,2.4
 THW,THW,ORG,0.3541666666666667,0.0,de,2.4
 Formel 1,Formel 1,ORG,-0.8333333333333334,0.0,de,2.4
@@ -73,19 +73,19 @@ FDP,FDP,ORG,0.0,0.0,de,1.1
 ge…,ge…,ORG,-0.9090909090909091,0.0,de,1.1
 stern-Newsblog,stern-Newsblog,ORG,0.0,0.0,de,1.0
 Einsat…,Einsat…,ORG,0.0,0.0,de,1.0
-weiterlesenTief Cerry,weiterlesenTief Cerry,ORG,0.0,0.0,de,1.0
+X@chematierr…,X@chematierr…,ORG,0.0,0.0,de,1.0
+Landesamt für Umwelt- und Arbeitsschutz Saarland,Landesamt für Umwelt- und Arbeitsschutz Saarland,ORG,0.2333333333333333,0.0,de,1.0
+Alarmstufe Violet,Alarmstufe Violet,ORG,0.0,0.0,de,1.0
 "Link
 ","Link
 ",ORG,0.2333333333333333,0.0,de,1.0
-X@chematierr…,X@chematierr…,ORG,0.0,0.0,de,1.0
 Landesamt…,Landesamt…,ORG,0.0,0.0,de,1.0
-Alarmstufe Violet,Alarmstufe Violet,ORG,0.0,0.0,de,1.0
 Schausteller,Schausteller,ORG,-0.5,0.0,de,1.0
 Jornades Flamenques,Jornades Flamenques,ORG,0.0,0.0,de,1.0
 DW,DW,ORG,0.0,0.0,de,1.0
 Ostdeutschland,Ostdeutschland,ORG,0.0,0.0,de,1.0
 Samst…,Samst…,ORG,0.15000000000000002,0.0,de,1.0
-lrs,lrs,ORG,0.2333333333333333,0.0,de,1.0
+weiterlesenTief Cerry,weiterlesenTief Cerry,ORG,0.0,0.0,de,1.0
 Luftmassen für Abkühlung,Luftmassen für Abkühlung,ORG,0.7,0.0,de,1.0
 Deutschen W…,Deutschen W…,ORG,0.0,0.0,de,1.0
 Chaos Franken,Chaos Franken,ORG,0.7,0.0,de,1.0
@@ -95,7 +95,7 @@ L…,L…,ORG,0.0,0.0,de,1.0
 Dubai,Dubai,ORG,-1.0,0.0,de,1.0
 News,News,ORG,-1.0,0.0,de,1.0
 SZ,SZ,ORG,0.0,0.0,de,1.0
-Landesamt für Umwelt- und Arbeitsschutz Saarland,Landesamt für Umwelt- und Arbeitsschutz Saarland,ORG,0.2333333333333333,0.0,de,1.0
+lrs,lrs,ORG,0.2333333333333333,0.0,de,1.0
 s…,s…,ORG,0.0,0.0,de,1.0
 Berlin …,Berlin …,ORG,0.0,0.0,de,1.0
 Union Berlin,Union Berlin,ORG,0.0,0.0,de,1.0
@@ -171,7 +171,7 @@ Rotem Kreuz,Rotem Kreuz,ORG,0.0,0.0,de,1.0
 au…,au…,ORG,0.0,0.0,de,1.0
 Hochw…,Hochw…,ORG,0.7,0.0,de,1.0
 Hitze,Hitze,ORG,0.0,0.0,de,1.0
-Verkeh…,Verkeh…,ORG,0.0,0.0,de,1.0
+ADAC,ADAC,ORG,-1.0,0.0,de,1.0
 Colombo,Colombo,ORG,0.0,0.0,de,1.0
 Leb…,Leb…,ORG,0.0,0.0,de,1.0
 Außenwelt …,Außenwelt …,ORG,0.0,0.0,de,1.0
@@ -225,7 +225,7 @@ Erdrutsch,Erdrutsch,ORG,0.7,0.0,de,1.0
 Sonntag …,Sonntag …,ORG,0.0,0.0,de,1.0
 Le…,Le…,ORG,0.0,0.0,de,1.0
 Schla…,Schla…,ORG,0.0,0.0,de,1.0
-ADAC,ADAC,ORG,-1.0,0.0,de,1.0
+Verkeh…,Verkeh…,ORG,0.0,0.0,de,1.0
 G…,G…,ORG,-1.0,0.0,de,1.0
 LKW,LKW,ORG,0.0,0.0,de,1.0
 angeor…,angeor…,ORG,1.0,0.0,de,1.0
