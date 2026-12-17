@@ -17,7 +17,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Regenmassen',de,Hazard,#9e3215,#e64118,1,0.0040561593852406
 'Regen Dachbegrünung',de,Mitigation,#679e2c,#61d01c,1,0.0029190515770331
 'Hochwasserwarnung Niederschlag',de,Mitigation,#a89216,#a89216,1,0.0014343924542335
-'Hangrutschung Niederschlag',de,Impacts,#679e2c,#679e2c,1,0.000535159045022
+'Hangrutschung Niederschlag',de,Impacts,#679e2c,#679e2c,1,0.0004548851882687
 'Starkniederschlag',de,Hazard,#9e3215,#9e3215,1,0.0002782764682628
 'Regenrückhalt',de,Mitigation,#9e3215,#f64118,1,2.372193719967487e-06
 'Niederschlagstage',de,Hazard,#4277e5,#638ed4,1,1.7868563549973286e-06
