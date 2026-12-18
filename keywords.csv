@@ -20,4 +20,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hangrutschung Niederschlag',de,Impacts,#679e2c,#679e2c,1,0.0004548851882687
 'Starkniederschlag',de,Hazard,#9e3215,#9e3215,1,0.0002782764682628
 'Regenrückhalt',de,Mitigation,#9e3215,#f64118,1,2.016364661972364e-06
-'Niederschlagstage',de,Hazard,#4277e5,#638ed4,1,1.7868563549973286e-06
+'Niederschlagstage',de,Hazard,#4277e5,#638ed4,1,1.5188279017477292e-06
