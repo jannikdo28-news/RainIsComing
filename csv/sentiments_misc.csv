@@ -64,8 +64,8 @@ we…,we…,MISC,,,de,2.7
 Unwetter in der Ägäis,Unwetter in der Ägäis,MISC,,,de,2.6
 südchinesischen,südchinesischen,MISC,,,de,2.6
 marokkanischen,marokkanischen,MISC,,,de,2.6
-Tornado,Tornado,MISC,,,de,2.3000000000000003
 Deutschem,Deutschem,MISC,,,de,2.3000000000000003
+Tornado,Tornado,MISC,,,de,2.2
 Berliner,Berliner,MISC,,,de,2.2
 Verkehr“,Verkehr“,MISC,,,de,2.1999999999999997
 V…,V…,MISC,,,de,2.1
@@ -133,8 +133,8 @@ Außenwelt,Außenwelt,MISC,0.0,0.21978021978021978,de,1.8
 NINA-Warn-App,NINA-Warn-App,MISC,,,de,1.8
 Regenzeit,Regenzeit,MISC,,,de,1.8
 Hochwassersaison in China,Hochwassersaison in China,MISC,,,de,1.8
-Wetter-Alarm in der Ägäis,Wetter-Alarm in der Ägäis,MISC,,,de,1.8
 James-Webb-Teleskop,James-Webb-Teleskop,MISC,,,de,1.8
+Wetter-Alarm in der Ägäis,Wetter-Alarm in der Ägäis,MISC,,,de,1.8
 Sachsen,Sachsen,MISC,0.012244897959183678,0.0,de,1.6000000000000003
 Unwetterschäden,Unwetterschäden,MISC,,,de,1.6
 Taifun in diesem Jahr,Taifun in diesem Jahr,MISC,,,de,1.6
@@ -174,12 +174,12 @@ JWST,JWST,MISC,,,de,1.0
 Donnersta…,Donnersta…,MISC,,,de,1.0
 Unwetterlage des Jahres,Unwetterlage des Jahres,MISC,,,de,1.0
 Gewitter und Starkregen,Gewitter und Starkregen,MISC,,,de,1.0
-deutsche Literaten,deutsche Literaten,MISC,,,de,1.0
+Atempause gesorg…,Atempause gesorg…,MISC,,,de,1.0
 Mittwoch gibts,Mittwoch gibts,MISC,,,de,1.0
 Der Rohrbacher Fischerei-Revierobmann,Der Rohrbacher Fischerei-Revierobmann,MISC,,,de,1.0
 Blitzeinschläge und Sturm,Blitzeinschläge und Sturm,MISC,,,de,1.0
 Erste Hitzewelle,Erste Hitzewelle,MISC,,,de,1.0
-A24,A24,MISC,0.25,0.0,de,1.0
+deutsche Literaten,deutsche Literaten,MISC,,,de,1.0
 Tag des Jahres,Tag des Jahres,MISC,,,de,1.0
 Hitze“,Hitze“,MISC,,,de,1.0
 v… Liebe Leser,v… Liebe Leser,MISC,,,de,1.0
@@ -206,7 +206,7 @@ Unwet…,Unwet…,MISC,,,de,1.0
 Auditori Caló de sOli 8,Auditori Caló de sOli 8,MISC,,,de,1.0
 WM,WM,MISC,,,de,1.0
 Starkregens,Starkregens,MISC,,,de,1.0
-X/visegrad24,X/visegrad24,MISC,,,de,1.0
+A24,A24,MISC,0.25,0.0,de,1.0
 Blitzeinschläge nah des Stadions,Blitzeinschläge nah des Stadions,MISC,,,de,1.0
 Deutschland-Spiel,Deutschland-Spiel,MISC,,,de,1.0
 Blau-grüne Infrastruktur“,Blau-grüne Infrastruktur“,MISC,,,de,1.0
@@ -214,7 +214,7 @@ Ein Unwetter mit Starkregen,Ein Unwetter mit Starkregen,MISC,,,de,1.0
 Schwerin/Ludwigslust,Schwerin/Ludwigslust,MISC,,,de,1.0
 Sä…,Sä…,MISC,,,de,1.0
 niederösterreichischen,niederösterreichischen,MISC,,,de,1.0
-Atempause gesorg…,Atempause gesorg…,MISC,,,de,1.0
+X/visegrad24,X/visegrad24,MISC,,,de,1.0
 Un…,Un…,MISC,0.0,0.0,de,1.0
 Tornado-Warnung,Tornado-Warnung,MISC,,,de,1.0
 Ze…,Ze…,MISC,,,de,1.0
@@ -361,10 +361,10 @@ Klimawandel-Stresstest,Klimawandel-Stresstest,MISC,,,de,1.0
 Fr…,Fr…,MISC,,,de,1.0
 Sonne“,Sonne“,MISC,,,de,1.0
 Wetterbericht“,Wetterbericht“,MISC,,,de,1.0
-Der Himmel über Bayern,Der Himmel über Bayern,MISC,,,de,1.0
+Dauerregen“,Dauerregen“,MISC,,,de,1.0
 Hambur…,Hambur…,MISC,,,de,1.0
 Der Dauerregen,Der Dauerregen,MISC,,,de,1.0
-Der zweite Advent,Der zweite Advent,MISC,,,de,1.0
+Der Himmel über Bayern,Der Himmel über Bayern,MISC,,,de,1.0
 Klimarisiko,Klimarisiko,MISC,,,de,1.0
 scheiße,scheiße,MISC,,,de,1.0
 Punk,Punk,MISC,,,de,1.0
@@ -381,8 +381,8 @@ Bildungsministerium,Bildungsministerium,MISC,,,de,1.0
 Glatteis-Gefahr“,Glatteis-Gefahr“,MISC,,,de,1.0
 NRW-Schulministerin,NRW-Schulministerin,MISC,,,de,1.0
 Gefahr für Leib und Leben auf den Straßen,Gefahr für Leib und Leben auf den Straßen,MISC,,,de,1.0
-Glatteisgefahr,Glatteisgefahr,MISC,0.0,0.0,de,1.0
 Wegen der Gefahr,Wegen der Gefahr,MISC,,,de,1.0
+Glatteisgefahr,Glatteisgefahr,MISC,0.0,0.0,de,1.0
 "Link2
 ","Link2
 ",MISC,,,de,1.0
@@ -391,7 +391,7 @@ Bundesliga-Auftakt,Bundesliga-Auftakt,MISC,,,de,1.0
 Entwarnung für Berlin,Entwarnung für Berlin,MISC,,,de,1.0
 Senat,Senat,MISC,,,de,1.0
 Naturkatastrophe“,Naturkatastrophe“,MISC,,,de,1.0
-Dauerregen“,Dauerregen“,MISC,,,de,1.0
+Der zweite Advent,Der zweite Advent,MISC,,,de,1.0
 Todesopfer in Asien,Todesopfer in Asien,MISC,,,de,1.0
 Herausforderu…,Herausforderu…,MISC,,,de,1.0
 Unwetterwarnung für Küste,Unwetterwarnung für Küste,MISC,,,de,1.0
@@ -431,7 +431,7 @@ Au…,Au…,MISC,,,de,1.0
 Flutkatastrophen,Flutkatastrophen,MISC,,,de,1.0
 DOK-FILM,DOK-FILM,MISC,,,de,1.0
 Die sintflutartige Regenfälle,Die sintflutartige Regenfälle,MISC,,,de,1.0
-Vietnam,Vietnam,MISC,-0.023419203747072605,0.0,de,1.0
+Vietnam,Vietnam,MISC,-0.023474178403755874,0.0,de,1.0
 Ka…,Ka…,MISC,,,de,1.0
 Umweltministerium am Samstag,Umweltministerium am Samstag,MISC,,,de,1.0
 Na…,Na…,MISC,,,de,1.0
@@ -527,8 +527,8 @@ Dschungelcamp,Dschungelcamp,MISC,,,de,1.0
 Joseph“,Joseph“,MISC,,,de,1.0
 Bolsonaro-Demo,Bolsonaro-Demo,MISC,,,de,1.0
 Gefahr in Spanien,Gefahr in Spanien,MISC,,,de,1.0
-AFP/Cristina Quicler,AFP/Cristina Quicler,MISC,,,de,1.0
 Todesfall,Todesfall,MISC,,,de,1.0
+AFP/Cristina Quicler,AFP/Cristina Quicler,MISC,,,de,1.0
 TTS-Player überspringenArtikel weiterlesenMelendugno,TTS-Player überspringenArtikel weiterlesenMelendugno,MISC,,,de,1.0
 peruanische,peruanische,MISC,,,de,1.0
 peruanischen,peruanischen,MISC,,,de,1.0
@@ -546,8 +546,8 @@ Dauerregen dr,Dauerregen dr,MISC,,,de,1.0
 Frühlingsgefühlen,Frühlingsgefühlen,MISC,,,de,1.0
 weiterlesenMünchen/Karlsruhe,weiterlesenMünchen/Karlsruhe,MISC,,,de,1.0
 Gefahr für Leib und Leben“,Gefahr für Leib und Leben“,MISC,,,de,1.0
-Prognose“,Prognose“,MISC,,,de,1.0
 ka…,ka…,MISC,,,de,1.0
+Prognose“,Prognose“,MISC,,,de,1.0
 deutschsprachige,deutschsprachige,MISC,,,de,1.0
 Erdrutsche is,Erdrutsche is,MISC,,,de,1.0
 08.02.2026,08.02.2026,MISC,,,de,1.0
