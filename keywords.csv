@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Starkregen',de,Hazard,#4287f5,#638ed4,3,0.1483238873075964
 'Unwetter Regen',de,Hazard,#a89216,#77731f,2,0.0778630249397196
-'Unwettergefahr',de,Mitigation,#679e2c,#61d01c,1,0.04953219117463861
+'Unwettergefahr',de,Mitigation,#679e2c,#61d01c,1,0.0495321911746386
 'Regenmengen',de,Impacts,#9e3215,#d64118,1,0.0478661256094939
 'Dauerregen',de,Hazard,#3288e5,#638ed4,1,0.0465611039205064
 'Erdrutsche Regen',de,Impacts,#9e3215,#802d16,1,0.0435777524565678
@@ -12,7 +12,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kanalisation Regen',de,Impacts,#9e3215,#b55035,1,0.0321709781235602
 'Extremwetter Regen',de,Hazard,#a89216,#c4b03b,1,0.0294109965199563
 'Regentage',de,Hazard,#6287e5,#638ed4,1,0.0183032128530798
-'Entsiegelung Regen',de,Mitigation,#679e2c,#61b00c,1,0.0142501491250331
+'Entsiegelung Regen',de,Mitigation,#679e2c,#61b00c,1,0.012112626756278135
 'Pegelstände Dauerregen',de,Impacts,#a89216,#87830f,1,0.0112037772599976
 'Regenmassen',de,Hazard,#9e3215,#e64118,1,0.0040561593852406
 'Regen Dachbegrünung',de,Mitigation,#679e2c,#61d01c,1,0.0029190515770331
