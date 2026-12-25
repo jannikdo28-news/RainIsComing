@@ -19,5 +19,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hochwasserwarnung Niederschlag',de,Mitigation,#a89216,#a89216,1,0.0012192335860984
 'Hangrutschung Niederschlag',de,Impacts,#679e2c,#679e2c,1,0.0004548851882687
 'Starkniederschlag',de,Hazard,#9e3215,#9e3215,1,0.0002365349980233
-'Regenrückhalt',de,Mitigation,#9e3215,#f64118,1,1.7139099626765095e-06
-'Niederschlagstage',de,Hazard,#4277e5,#638ed4,1,1.5188279017477292e-06
+'Regenrückhalt',de,Mitigation,#9e3215,#f64118,1,1.7139099626765097e-06
+'Niederschlagstage',de,Hazard,#4277e5,#638ed4,1,1.2910037164855698e-06
